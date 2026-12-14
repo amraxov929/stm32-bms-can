@@ -1,0 +1,6 @@
+# Build output
+Debug/
+Release/
+
+# User-specific IDE launch config (contains local paths)
+*.launch
